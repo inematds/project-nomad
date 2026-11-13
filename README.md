@@ -10,6 +10,22 @@
 
 </div>
 
+[![Project NOMAD: o conhecimento do mundo continua com você](guia/assets/banner.jpg)](https://inematds.github.io/project-nomad/guia/)
+
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+> Fork da INEMA do [Project NOMAD](https://github.com/Crosstalk-Solutions/project-nomad), da Crosstalk Solutions (Apache 2.0). O código não foi alterado; o guia em português/inglês/espanhol está em `guia/`. O README original, em inglês, continua logo abaixo.
+
+## O que é
+
+E se a internet cair, ou você estiver onde ela não chega? O Project NOMAD é um servidor de conhecimento e educação que roda no seu próprio computador e funciona sem internet. Você instala num Linux (Debian ou Ubuntu) e abre pelo navegador: Wikipédia e livros offline, cursos da Khan Academy, mapas, um chat com IA local, notas e ferramentas de dados. Precisa de internet só para instalar e para baixar o conteúdo que quiser guardar.
+
+## 📖 Guia de uso
+
+Guia completo (resumo + passo a passo): **https://inematds.github.io/project-nomad/guia/**
+
+🎬 Vídeo: em breve.
+
 ---
 
 Project NOMAD is a self-contained, offline-first knowledge and education server packed with critical tools, knowledge, and AI to keep you informed and empowered — anytime, anywhere.
