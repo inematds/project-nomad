@@ -1,0 +1,25 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "lTPSA4Qej4M",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "E se a internet cair e você ainda tiver Wikipédia, cursos e IA no seu computador? Project #shorts",
+   "data": "2026-11-13",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "0ime1xfLE9M",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "E se a internet cair e você ainda tiver Wikipédia, cursos e IA no seu computador? Project NOMAD",
+   "data": "2026-11-13",
+   "canal": "",
+   "fonte": "auto"
+  }
+ ]
+}
