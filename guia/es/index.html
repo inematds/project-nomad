@@ -105,7 +105,7 @@
   .techzone section{border-bottom:1px solid var(--line)}
   .vid{padding:0}
   .credit{font-size:.9rem;color:var(--mut)}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -143,7 +143,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">En resumen</span>
+  <span class="kicker chip">Para qué sirve este kit</span>
   <p>¿Y si se cae internet, o estás donde no llega? Project NOMAD es un servidor de conocimiento y educación que corre en tu propia computadora y funciona sin internet. Lo instalas en Linux (Debian o Ubuntu) y lo abres en el navegador: Wikipedia y libros sin conexión, cursos de Khan Academy, mapas, un chat con IA local, notas y herramientas de datos. Solo necesitas internet para instalar y para descargar el contenido que quieras guardar. Es un proyecto abierto de Crosstalk Solutions (licencia Apache 2.0).</p>
   <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Lo que entrega Project NOMAD: biblioteca sin conexión, cursos, mapas, IA local, notas y herramientas" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
@@ -180,6 +180,58 @@
   <h2>Cómo funciona</h2>
   <p class="sub">NOMAD es una interfaz de gestión y una API que organizan, con Docker, un conjunto de herramientas y contenidos. Se encarga de la instalación, la configuración y las actualizaciones.</p>
   <div class="flow"><span>Instalar (1 comando)</span><span class="arr">→</span><span>Abrir en el navegador</span><span class="arr">→</span><span>Asistente de configuración</span><span class="arr">→</span><span>Descargar contenido</span><span class="arr">→</span><span>Usar sin conexión</span></div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Cuánto cuesta</span>
+<h2>Qué es gratis y qué gasta IA</h2>
+<p class="sub">La guía y el programa son gratuitos, sin suscripción ni cobro por uso: la IA corre en tu computadora. Solo pagas la máquina, la electricidad y el internet. Si vas a comprar o armar una computadora, la guía de hardware del sitio oficial (projectnomad.us/hardware) muestra ejemplos por rango de precio.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>El chat, los títulos de las conversaciones y la búsqueda en tus documentos usan IA local. No gasta ningún plan, solo memoria, procesador y tarjeta gráfica.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sin IA</h3><p>El panel, Wikipedia y libros sin conexión, cursos, mapas, notas y herramientas de datos corren en tu computadora, sin gastar IA.</p></div>
+<div class="cu-c"><h3>🔌 Servicio externo</h3><p>Solo para descargar y actualizar: GitHub, Kiwix, mapas, datos de medicamentos y lista de modelos. El código no pide ninguna clave de pago para eso.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quién lo hace</th><th>Qué gasta</th><th>Dónde se cambia el modelo</th></tr>
+<tr><td data-l="Etapa">Instalar NOMAD en Linux</td><td data-l="Quién lo hace">🙋 tú</td><td data-l="Qué gasta">gratis</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Descargar Wikipedia, libros y otros contenidos</td><td data-l="Quién lo hace">⚙️ programa</td><td data-l="Qué gasta">gratis, usa internet y disco</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Descargar los mapas</td><td data-l="Quién lo hace">⚙️ programa</td><td data-l="Qué gasta">gratis, usa internet y disco</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Descargar un modelo de IA a tu computadora</td><td data-l="Quién lo hace">⚙️ programa</td><td data-l="Qué gasta">gratis, usa internet y disco</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Conversar con la IA local</td><td data-l="Quién lo hace">🧠 IA local</td><td data-l="Qué gasta">nada más que electricidad</td><td data-l="Dónde se cambia el modelo"><code>chat.lastModel</code></td></tr>
+<tr><td data-l="Etapa">Crear títulos y sugerencias de conversación</td><td data-l="Quién lo hace">🧠 IA local</td><td data-l="Qué gasta">nada más que electricidad</td><td data-l="Dónde se cambia el modelo"><code>ai.tasksModel</code></td></tr>
+<tr><td data-l="Etapa">Preparar tus documentos para que la IA los consulte</td><td data-l="Quién lo hace">🧠 IA local</td><td data-l="Qué gasta">nada más que electricidad</td><td data-l="Dónde se cambia el modelo">fijo en el código</td></tr>
+</table></div>
+<p class="cu-n">El modelo del chat se elige en la misma pantalla, y el de las tareas, en los ajustes de modelos. Lo que encarece es la máquina: los modelos más grandes piden más memoria y una mejor tarjeta gráfica.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">Qué incluye el kit</span>
+<h2>Todo lo que recibes, en una lista</h2>
+<p class="sub">Este kit te ayuda a armar en tu computadora una biblioteca con libros, cursos, mapas y chat con IA que sigue funcionando cuando se cae internet. Para eso, recibes todo lo que está en la lista de abajo. El kit es gratuito y abierto; si vas a comprar o armar una computadora para esto, la guía de hardware del sitio oficial (projectnomad.us/hardware) muestra ejemplos por rango de precio.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Lo que usas en el navegador</h3>
+<ul class="lista sim">
+<li><div><strong>Panel y asistente de inicio</strong><span>reúne todo en una pantalla y te guía en la primera configuración, con la elección de herramientas, mapas y contenidos.</span></div></li>
+<li><div><strong>Biblioteca sin conexión</strong><span>descarga Wikipedia, libros y guías de medicina, supervivencia y reparaciones para leer sin internet; las colecciones están en inglés.</span></div></li>
+<li><div><strong>Chat con IA y tus documentos</strong><span>conversa con una IA que corre en tu computadora y busca respuestas en los archivos que subes; pide una máquina más potente.</span></div></li>
+<li><div><strong>Mapas sin conexión</strong><span>muestra en el navegador los mapas de las regiones que descargaste antes y guarda marcadores en los lugares que elijas.</span></div></li>
+<li><div><strong>Consulta de medicamentos</strong><span>busca prospectos oficiales de Estados Unidos por nombre o síntoma, en inglés; es información y no reemplaza al médico.</span></div></li>
+<li><div><strong>Catálogo de aplicaciones</strong><span>instala desde el panel cursos, notas, herramientas de datos y de PDF, lector de libros, gestor de contraseñas y más.</span></div></li>
+<li><div><strong>Prueba de rendimiento</strong><span>mide el procesador, la memoria, el disco y la IA de tu computadora y muestra un puntaje.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Lo que viene incluido</h3>
+<ul class="lista sim">
+<li><div><strong>Instalador para Linux</strong><span>instala el sistema en Debian o Ubuntu desde la terminal; necesita internet y contraseña de administrador.</span></div></li>
+<li><div><strong>Scripts de mantenimiento</strong><span>inician, detienen, actualizan o eliminan el sistema; la eliminación pide confirmación antes de borrar.</span></div></li>
+<li><div><strong>Actualizaciones automáticas</strong><span>actualizan el sistema, las aplicaciones y los contenidos cuando hay internet; vienen desactivadas y tú decides si las activas.</span></div></li>
+<li><div><strong>Manual dentro del sistema</strong><span>explica en inglés los primeros pasos, las aplicaciones, las actualizaciones y las dudas comunes.</span></div></li>
+<li><div><strong>Pruebas del código</strong><span>revisan partes del sistema y la calidad de las búsquedas de la IA; sirven a quien quiere modificar el código.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">

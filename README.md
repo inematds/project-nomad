@@ -30,6 +30,36 @@ Guia completo (resumo + passo a passo): **https://inematds.github.io/project-nom
 
 Project NOMAD is a self-contained, offline-first knowledge and education server packed with critical tools, knowledge, and AI to keep you informed and empowered — anytime, anywhere.
 
+## Quanto custa
+
+O guia e o programa são gratuitos, sem assinatura nem cobrança por uso: a IA roda no seu computador. Você paga só a máquina, a energia e a internet. Se for comprar ou montar um computador, o guia de hardware do site oficial (projectnomad.us/hardware) mostra exemplos por faixa de preço.
+
+- **🧠 IA:** O chat, os títulos das conversas e a busca nos seus documentos usam IA local. Não gasta plano nenhum, só memória, processador e placa de vídeo.
+- **⚙️ Programa, sem IA:** Painel, Wikipédia e livros offline, cursos, mapas, notas e ferramentas de dados rodam no seu computador, sem gastar IA.
+- **🔌 Serviço externo:** Só para baixar e atualizar: GitHub, Kiwix, mapas, dados de remédios e lista de modelos. O código não pede chave paga para isso.
+
+## O que vem no kit
+
+Este kit serve para montar no seu computador uma biblioteca com livros, cursos, mapas e chat com IA que continua funcionando quando a internet cai. Para isso, você recebe:
+
+**O que você usa no navegador**
+
+- **[Painel e assistente de início](admin/inertia/pages/easy-setup/index.tsx)**: reúne tudo numa tela e guia a primeira configuração, com a escolha de ferramentas, mapas e conteúdos.
+- **[Biblioteca offline](collections/kiwix-categories.json)**: baixa Wikipédia, livros e guias de medicina, sobrevivência e consertos para ler sem internet; as coleções são em inglês.
+- **[Chat com IA e seus documentos](admin/inertia/pages/chat.tsx)**: conversa com uma IA que roda no seu computador e busca respostas nos arquivos que você envia; pede máquina mais forte.
+- **[Mapas offline](admin/inertia/pages/maps.tsx)**: mostra no navegador os mapas das regiões que você baixou antes e guarda marcadores nos lugares que você escolher.
+- **[Consulta de remédios](admin/inertia/pages/drug-reference/index.tsx)**: busca bulas oficiais dos Estados Unidos por nome ou sintoma, em inglês; é informação e não substitui o médico.
+- **[Catálogo de aplicativos](admin/inertia/pages/supply-depot.tsx)**: instala pelo painel cursos, notas, ferramentas de dados e de PDF, leitor de livros, cofre de senhas e outros.
+- **[Teste de desempenho](admin/inertia/pages/settings/benchmark.tsx)**: mede processador, memória, disco e IA do seu computador e mostra uma nota.
+
+**O que vem junto**
+
+- **[Instalador para Linux](install/install_nomad.sh)**: instala o sistema no Debian ou Ubuntu pelo terminal; precisa de internet e de senha de administrador.
+- **[Scripts de manutenção](install)**: ligam, param, atualizam ou removem o sistema; a remoção pede confirmação antes de apagar.
+- **[Atualizações automáticas](admin/inertia/pages/settings/update.tsx)**: atualizam o sistema, os aplicativos e os conteúdos quando há internet; vêm desligadas e você decide se liga.
+- **[Manual dentro do sistema](admin/docs)**: explica em inglês os primeiros passos, os aplicativos, as atualizações e as dúvidas comuns.
+- **[Testes do código](admin/tests)**: conferem partes do sistema e a qualidade das buscas da IA; servem a quem quer mexer no código.
+
 ## Installation & Quickstart
 Project NOMAD can be installed on any Debian-based operating system (we recommend Ubuntu 26.04 LTS; 24.04 LTS and Debian 12 are also supported). Installation is completely terminal-based, and all tools and resources are designed to be accessed through the browser, so there's no need for a desktop environment if you'd rather setup NOMAD as a "server" and access it through other clients.
 

@@ -105,7 +105,7 @@
   .techzone section{border-bottom:1px solid var(--line)}
   .vid{padding:0}
   .credit{font-size:.9rem;color:var(--mut)}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -143,7 +143,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">In short</span>
+  <span class="kicker chip">What this kit is for</span>
   <p>What if the internet goes down, or you are somewhere it never reaches? Project NOMAD is a knowledge and education server that runs on your own computer and works without internet. You install it on Linux (Debian or Ubuntu) and open it in the browser: offline Wikipedia and ebooks, Khan Academy courses, maps, a local AI chat, notes and data tools. You only need internet to install it and to download the content you want to keep. It is an open project by Crosstalk Solutions (Apache 2.0 license).</p>
   <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="What Project NOMAD delivers: offline library, courses, maps, local AI, notes and tools" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
@@ -180,6 +180,58 @@
   <h2>How it works</h2>
   <p class="sub">NOMAD is a management UI and an API that organize, through Docker, a set of tools and content. It handles installation, configuration and updates.</p>
   <div class="flow"><span>Install (1 command)</span><span class="arr">→</span><span>Open in the browser</span><span class="arr">→</span><span>Setup wizard</span><span class="arr">→</span><span>Download content</span><span class="arr">→</span><span>Use offline</span></div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide and the program are free, with no subscription and no usage fees: the AI runs on your own computer. You only pay for the machine, the electricity and the internet. If you plan to buy or build a computer for this, the hardware guide on the official site (projectnomad.us/hardware) shows example builds by price range.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>The chat, the conversation titles and the search across your documents use local AI. It doesn't use up any plan, only memory, processor and graphics card.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>The panel, offline Wikipedia and ebooks, courses, maps, notes and data tools run on your own computer, without using AI.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>Only for downloading and updating: GitHub, Kiwix, maps, medication data and the list of models. The code doesn't ask for a paid key for this.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Install NOMAD on Linux</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">free</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Download Wikipedia, ebooks and other content</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">free, uses internet and disk space</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Download the maps</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">free, uses internet and disk space</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Download an AI model to your computer</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">free, uses internet and disk space</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Chat with the local AI</td><td data-l="Who does it">🧠 local AI</td><td data-l="What it uses">nothing beyond electricity</td><td data-l="Where to change the model"><code>chat.lastModel</code></td></tr>
+<tr><td data-l="Step">Create conversation titles and suggestions</td><td data-l="Who does it">🧠 local AI</td><td data-l="What it uses">nothing beyond electricity</td><td data-l="Where to change the model"><code>ai.tasksModel</code></td></tr>
+<tr><td data-l="Step">Prepare your documents for the AI to consult</td><td data-l="Who does it">🧠 local AI</td><td data-l="What it uses">nothing beyond electricity</td><td data-l="Where to change the model">fixed in the code</td></tr>
+</table></div>
+<p class="cu-n">The chat model is chosen right on the chat screen, and the one for tasks in the model settings. What drives up the cost is the machine: larger models need more memory and a better graphics card.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you set up a library on your own computer with books, courses, maps and an AI chat that keeps working when the internet goes down. You get everything in the list below. The kit is free and open; if you plan to buy or build a computer for this, the hardware guide on the official site (projectnomad.us/hardware) shows example builds by price range.</p>
+<div class="duas">
+<div class="bloco">
+<h3>What you use in the browser</h3>
+<ul class="lista sim">
+<li><div><strong>Dashboard and setup wizard</strong><span>brings everything together on one screen and walks you through the first setup, where you choose tools, maps and content.</span></div></li>
+<li><div><strong>Offline library</strong><span>downloads Wikipedia, books and guides on medicine, survival and repairs to read without internet; the collections are in English.</span></div></li>
+<li><div><strong>AI chat with your documents</strong><span>lets you chat with an AI that runs on your own computer and looks for answers in the files you upload; needs a more powerful machine.</span></div></li>
+<li><div><strong>Offline maps</strong><span>shows the maps of the regions you downloaded earlier in the browser and saves markers at the places you choose.</span></div></li>
+<li><div><strong>Medication lookup</strong><span>searches official United States drug labels by name or symptom, in English; it is for information only and does not replace a doctor.</span></div></li>
+<li><div><strong>App catalog</strong><span>installs courses, notes, data and PDF tools, an ebook reader, a password vault and more from the dashboard.</span></div></li>
+<li><div><strong>Performance test</strong><span>measures your computer's processor, memory, disk and AI performance and shows a score.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What comes with it</h3>
+<ul class="lista sim">
+<li><div><strong>Linux installer</strong><span>installs the system on Debian or Ubuntu from the terminal; needs internet and an administrator password.</span></div></li>
+<li><div><strong>Maintenance scripts</strong><span>start, stop, update or remove the system; removal asks for confirmation before deleting anything.</span></div></li>
+<li><div><strong>Automatic updates</strong><span>update the system, the apps and the content when there is internet; they come turned off and you decide whether to turn them on.</span></div></li>
+<li><div><strong>Built-in manual</strong><span>explains the first steps, the apps, the updates and common questions, in English.</span></div></li>
+<li><div><strong>Code tests</strong><span>check parts of the system and the quality of the AI searches; they are for people who want to work on the code.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">
